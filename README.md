@@ -5,6 +5,8 @@
 **Сайт:** https://linmoapp.ru
 **Приложение:** https://linmoapp.ru/download
 
+![Главная страница linmoapp.ru](preview.png)
+
 ## Что внутри
 
 - `index.html` — лендинг с интерактивной Three.js-сценой;
