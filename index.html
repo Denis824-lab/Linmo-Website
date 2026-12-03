@@ -1,202 +1,24 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#09080d" />
-    <meta name="description" content="Переводите текст, скриншоты и документы, общайтесь с ИИ и включайте живые субтитры — в одном приложении для Windows." />
-    <link rel="canonical" href="https://linmoapp.ru/" />
-    <meta property="og:title" content="Linmo — ИИ-переводчик по скриншотам, тексту и документам" />
-    <meta property="og:description" content="Переводите текст, скриншоты и документы, общайтесь с ИИ и включайте живые субтитры — в одном приложении для Windows." />
-    <meta property="og:image" content="https://linmoapp.ru/og-image.jpg" />
-    <meta property="og:type" content="website" />
-    <title>Linmo — ИИ-переводчик по скриншотам, тексту и документам</title>
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" type="image/svg+xml" href="/Icon.svg" />
-    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
-    <link rel="apple-touch-icon" href="/Icon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=20260716.3" />
-    <script type="importmap">
-      {"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}
-    </script>
-    <script type="module" src="three-scene.js?v=20260715.1"></script>
-    <script src="script.js?v=20260715.2" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#content">К содержимому</a>
-    <div class="noise" aria-hidden="true"></div>
-    <div class="cursor-light" aria-hidden="true"></div>
-
-    <header class="nav-wrap">
-      <nav class="nav shell" aria-label="Основная навигация">
-        <a class="brand" href="#content" aria-label="Linmo, на главную">
-          <span class="brand-mark"><img src="/Logo.svg?v=1" alt="" /></span>
-          <span>Linmo</span>
-        </a>
-        <div class="nav-links">
-          <a href="#experience">Возможности</a>
-          <a href="#how">Как работает</a>
-          <a href="#access">Скачать</a>
-          <div data-auth-controls class="nav-mobile-auth"></div>
-        </div>
-        <div class="nav-actions">
-          <div data-auth-controls></div>
-          <a class="pill pill-small" href="/download">Скачать бесплатно <span>↓</span></a>
-        </div>
-        <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
-      </nav>
-    </header>
-
-    <main id="content">
-      <section class="hero shell">
-        <div class="hero-copy">
-          <div class="status reveal"><span></span> Open beta · Windows</div>
-          <h1 class="reveal">ИИ-переводчик по скриншотам,<br /><em>тексту и документам.</em></h1>
-          <p class="hero-lead reveal">Linmo переводит текст, экран и документы, распознаёт речь и показывает живые субтитры — в одном приложении для Windows.</p>
-          <div class="hero-actions reveal">
-            <a class="pill pill-primary magnetic" href="/download"><span class="pill-glow"></span>Скачать бесплатно <b>↓</b></a>
-          </div>
-          <div class="trust-row reveal">
-            <div class="avatars"><span>А</span><span>文</span><span>A</span><span>あ</span></div>
-            <p><strong>Уже скачали <span data-download-count>100+</span> раз</strong><br />без границ между вами и миром</p>
-          </div>
-        </div>
-
-        <div class="hero-visual reveal" aria-label="Интерактивная 3D-модель Linmo">
-          <div class="visual-halo"></div>
-          <canvas id="linmo-orb"></canvas>
-          <div class="orbit-copy orbit-copy-a"><span>CONTEXT</span></div>
-          <div class="orbit-copy orbit-copy-b"><span>MEANING</span></div>
-          <div class="translation-card card-one">
-            <span class="language">EN</span>
-            <p>It just feels right.</p>
-            <i>Original</i>
-          </div>
-          <div class="translation-card card-two">
-            <span class="language">RU</span>
-            <p>Просто то, что нужно.</p>
-            <i><b></b> Контекст сохранён</i>
-          </div>
-          <div class="drag-hint"><span>↔</span> вращайте</div>
-        </div>
-        <div class="scroll-note"><span></span>Исследуйте Linmo</div>
-      </section>
-
-      <section class="language-ribbon" aria-label="Поддерживаемые языки">
-        <div class="ribbon-track">
-          <span>Hello</span><i>✦</i><span>Bonjour</span><i>✦</i><span>Привет</span><i>✦</i><span>こんにちは</span><i>✦</i><span>Hola</span><i>✦</i><span>Ciao</span><i>✦</i>
-          <span>Hello</span><i>✦</i><span>Bonjour</span><i>✦</i><span>Привет</span><i>✦</i><span>こんにちは</span><i>✦</i><span>Hola</span><i>✦</i><span>Ciao</span><i>✦</i>
-        </div>
-      </section>
-
-      <section class="manifesto shell section" id="experience">
-        <p class="section-label reveal"><span>01</span> Другая глубина перевода</p>
-        <div class="manifesto-grid">
-          <h2 class="reveal">Переводчик должен<br />понимать <em>вас.</em></h2>
-          <p class="reveal">Не выдавать механическую замену слов, а считывать намерение. Linmo удерживает мысль целиком — от деловой точности до живой разговорной речи.</p>
-        </div>
-        <div class="bento">
-          <article class="bento-card bento-main reveal" data-tilt>
-            <div class="card-index">01 / CONTEXT</div>
-            <div class="context-demo">
-              <div class="context-line"><span>Исходный текст</span><b>“Break a leg!”</b></div>
-              <div class="pulse-line"><i></i><i></i><i></i><i></i><i></i></div>
-              <div class="context-result"><span>Linmo понимает идиому</span><b>«Ни пуха ни пера!»</b></div>
-            </div>
-            <div><h3>Контекст вместо кальки</h3><p>Смысл фразы остаётся живым — даже когда дословный перевод бессилен.</p></div>
-          </article>
-          <article class="bento-card bento-speed reveal" data-tilt>
-            <div class="card-index">02 / SPEED</div>
-            <div class="speed-number"><strong data-count="0">5</strong><span>режимов</span></div>
-            <div><h3>Термины на месте</h3><p>IT, медицина, право, инженерия и бизнес.</p></div>
-          </article>
-          <article class="bento-card bento-tone reveal" data-tilt>
-            <div class="card-index">03 / WORKFLOW</div>
-            <div class="tone-switch" role="group" aria-label="Способ перевода">
-              <button class="active" type="button" data-tone="Экран">Экран</button><button type="button" data-tone="Буфер">Буфер</button><button type="button" data-tone="Речь">Речь</button>
-            </div>
-            <blockquote data-tone-copy>Alt+Z — выделите область на экране</blockquote>
-            <div><h3>Ваш рабочий ритм</h3><p>Горячие клавиши настраиваются в приложении.</p></div>
-          </article>
-        </div>
-      </section>
-
-      <section class="linni-section section" id="linni">
-        <div class="shell linni-layout">
-          <div class="linni-copy reveal">
-            <p class="section-label"><span>02</span> Линни · ИИ-помощник</p>
-            <h2>Не только перевести.<br /><em>Помочь понять.</em></h2>
-            <p>Линни — полноценный чат с ИИ прямо в Linmo. Объяснит правило, проверит формулировку, поможет с текстом и разберётся в прикреплённом изображении — без лишних вкладок.</p>
-            <ul class="linni-points" aria-label="Возможности Линни">
-              <li>Объясняет правила и сложные фразы простым языком</li>
-              <li>Делает текст яснее, естественнее и точнее по тону</li>
-              <li>Помогает проверить перевод и увидеть лучший вариант</li>
-            </ul>
-            <div class="linni-actions">
-              <a class="pill pill-primary magnetic" href="/download">Попробовать Линни <b>↓</b></a>
-              <a class="linni-login-link" href="/login">Войти в аккаунт</a>
-            </div>
-            <small>Линни доступна после входа в аккаунт Linmo.</small>
-          </div>
-          <div class="linni-demo reveal" aria-label="Пример диалога с Линни">
-            <div class="linni-demo__top"><span class="linni-demo__mark">L</span><div><b>Линни</b><small><i></i> ИИ-помощник Linmo</small></div><span class="linni-demo__more">•••</span></div>
-            <div class="linni-thread">
-              <div class="linni-message linni-message--user">Проверь перевод: “I’m looking forward to hearing from you.”</div>
-              <div class="linni-message linni-message--assistant"><span>Лучше так:</span><strong>«Буду рад вашему ответу.»</strong><p>Это естественная деловая формулировка. Дословное «С нетерпением жду вестей от вас» звучит менее живо.</p></div>
-            </div>
-            <div class="linni-suggestions"><button type="button">Объяснить правило</button><button type="button">Сделать естественнее</button></div>
-            <div class="linni-input"><span>Спросите Линни…</span><b>↑</b></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="product-section section" id="how">
-        <div class="shell">
-          <p class="section-label reveal"><span>03</span> Продукт в действии</p>
-          <div class="product-heading reveal"><h2>Выделили. Нажали.<br /><em>Поняли.</em></h2><p>Одна комбинация клавиш — и точный перевод уже рядом. Без переключения вкладок и потери фокуса.</p></div>
-          <div class="product-stage reveal" data-product-stage>
-            <div class="stage-glow"></div>
-            <div class="fake-window">
-              <div class="fake-titlebar"><div><i></i><i></i><i></i></div><span>Linmo / Translate</span><b>ALT + Q</b></div>
-              <div class="fake-body">
-                <div class="source-pane"><small>ENGLISH · AUTO</small><p>Design is not just what it looks like. Design is how it <mark>works.</mark></p><span>37 symbols</span></div>
-                <button class="swap-button" type="button" aria-label="Поменять языки">⇄</button>
-                <div class="result-pane"><small>РУССКИЙ · ЕСТЕСТВЕННЫЙ</small><p>Дизайн — это не только то, как что-то выглядит. Это то, как оно <mark>работает.</mark></p><div><span>Контекст</span><span>Естественно</span><button type="button">⧉</button></div></div>
-              </div>
-            </div>
-            <div class="shortcut-chip"><kbd>Alt</kbd><b>+</b><kbd>Q</kbd><span>Перевод буфера</span></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="access section shell" id="access">
-        <div class="access-card reveal">
-          <div class="access-orb"></div>
-          <p class="section-label"><span>04</span> Открытая beta</p>
-          <h2>Мир говорит.<br /><em>Вы понимаете.</em></h2>
-          <p>Скачайте Linmo, создайте единый аккаунт и подтвердите email. Все функции приложения доступны бесплатно и без ограничений.</p>
-          <div class="access-form">
-            <a class="pill pill-primary" href="/download">Скачать бесплатно <b>↓</b></a>
-            <a class="access-login-link" href="/login?mode=register">Уже скачали? Создать аккаунт</a>
-          </div>
-          <small class="form-note">Windows 10/11 · все функции без ограничений · email нужен только для входа в Linmo.</small>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer shell">
-      <a class="brand" href="#content"><span class="brand-mark"><img src="/Logo.svg?v=1" alt="" /></span><span>Linmo</span></a>
-      <p>Текст, скриншоты, документы и речь — в одном приложении.</p>
-      <div><a href="privacy.html">Конфиденциальность</a><a href="terms.html">Условия</a><a href="contact.html">Контакты</a></div>
-      <span>© 2026</span>
-    </footer>
-    <div class="cookie-bar" role="dialog" aria-label="Использование cookie" data-cookie-consent hidden>
-      <p>Используем cookie для улучшения Linmo. <a href="privacy.html">Подробнее</a></p>
-      <div><button type="button" data-cookie-decline>Отклонить</button><button type="button" data-cookie-accept>Принять</button></div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Linmo переводит текст, снимки экрана и документы на Windows. Внутри — Линни: ИИ-ассистент, который отвечает на любые вопросы.">
+  <meta name="theme-color" content="#d6efeb">
+  <title>Linmo — переводчик и ИИ для Windows</title>
+  <link rel="icon" href="/media/linmo-mark.png" type="image/png">
+  <script type="module" crossorigin src="/assets/main-D4NyekYd.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-u1j3TU2T.css">
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <div id="root"></div>
+  <noscript>
+    <div class="no-script">
+      <h1>Linmo — переводчик и ИИ для Windows</h1>
+      <p>Переводите текст, снимки экрана и документы. Спрашивайте Линни о чём угодно.</p>
+      <p><a href="https://github.com/Denis824-lab/Linmo-Releases/releases/download/v0.1.48/Linmo_0.1.48_x64-setup.exe">Скачать установщик</a> · Версия 0.1.48 · Windows x64</p>
     </div>
-    <script type="module" src="auth-state.js"></script>
-  </body>
+  </noscript>
+</body>
 </html>

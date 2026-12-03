@@ -1,9 +1,0 @@
-{
-  "version": "0.1.0-beta.36",
-  "url": "https://github.com/Denis824-lab/Lingo-Releases/releases/download/v0.1.0-beta.36/Lingo-Setup-0.1.0-beta.36.exe",
-  "sha256": "4e2fb876a544106c10a525556a5606d65d865306c6a6d7da0bb53adc37051e88",
-  "notes": [
-    "Переходное обновление устанавливает Linmo и переносит профиль Lingo без удаления исходных данных.",
-    "Следующие обновления будут приходить через надежный канал Linmo."
-  ]
-}
