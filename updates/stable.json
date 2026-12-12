@@ -1,0 +1,9 @@
+{
+  "version": "0.1.62",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZkdMaDhqSWh4YmFLaHkvTEsrOW5seGJFejNFd0Y5Z2xMMWtTNkdVZC82VkwrVEo0NE1YcStwdms4Z2JtVHdvUzNBVGVsQlJrT0VnZkhwVUw2SFU4QnZGZytrQndmL3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAxNzUzCWZpbGU6TGlubW9fMC4xLjYyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNjIKM1dybnRvSW55QjZCeUtqZHN0amNlaFFUK3daaGFrZ2lnV0RoQ1lna0tTYkFXTGsyZmwrTTR4QXFXNnE5TENKcC9Va2lRQzdQUmhvKytIRVJoK0xBQ1E9PQo=",
+      "url": "https://github.com/Denis824-lab/Linmo-Releases/releases/download/v0.1.62/Linmo_0.1.62_x64-setup.exe"
+    }
+  }
+}
